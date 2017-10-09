@@ -1,4 +1,4 @@
-All rules: (External www)[http://www.stroustrup.com/JSF-AV-rules.pdf]
+All rules: [External www](http://www.stroustrup.com/JSF-AV-rules.pdf)
 
 Common style guide:
 ```c
