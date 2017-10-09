@@ -1,6 +1,6 @@
 All rules: [External www](http://www.stroustrup.com/JSF-AV-rules.pdf)
 
-Common style guide:
+#Common style guide:
 ```c
 class Example_class_name
 {
